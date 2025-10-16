@@ -14,7 +14,6 @@ Scrappy is an art scraper for muOS, with the standout feature of incorporating a
 * OTA updates
 
 ## Caveats
-* Screenscraper credentials need to be manually added to `skyscraper_config.ini`
 * First time scraping can be slow (this is expected, but worth noting)
 
 ![image](https://github.com/user-attachments/assets/3f22110f-9df0-4ee6-80f5-e83f42dd1052)
