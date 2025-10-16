@@ -26,7 +26,7 @@ If no assigned cores are found, you'll get this warning:
 * *No platforms found; your paths might not have cores assigned*
 
 ## Reporting bugs
-This is a project that is being developed at a fast pace, and bugs *will* happen. If they happen to you, it is **extremely important** that you provide relevant information when [opening an issue](https://github.com/saitamasahil/scrappy/issues).
+This is a project that is being developed at a fast pace, and bugs *will* happen. If they happen to you, it is **extremely important** that you provide relevant information when [opening an issue](https://github.com/saitamasahil/scrappy/issues/new).
 
 1. Report which version of Scrappy you are running
 2. Provide your **log file** of when the bug happened. Logs are located at `/mnt/mmc/MUOS/application/Scrappy/.scrappy/logs`
