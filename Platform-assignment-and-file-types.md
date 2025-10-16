@@ -126,9 +126,8 @@ zx81
 zxspectrum
 ```
 ## muOS catalogue folders
-List of muOS catalogue folders:
+List of muOS catalogue folders (current mapping):
 ```
-Commodore Amiga
 Amstrad
 Arcade
 Arduboy
@@ -138,69 +137,72 @@ Atari 7800
 Atari Jaguar
 Atari Lynx
 Atari ST-STE-TT-Falcon
-Sega Atomiswave Naomi
+Bandai WonderSwan Color
+ColecoVision
+Commodore Amiga
 Commodore C128
 Commodore C64
-Philips CDi
-Fairchild ChannelF
-ColecoVision
-Sega Dreamcast
+Commodore VIC-20
+External - Ports
+Fairchild Channel F
+GCE Vectrex
 Handheld Electronic - Game and Watch
-Sega Game Gear
+Java J2ME
+LowRes NX
+Mega Duck - Cougar Boy
+Mattel - Intellivision
+Microsoft MSX
+NEC PC Engine
+NEC PC Engine CD
+NEC PC Engine SuperGrafx
+NEC PC-FX
+NEC PC-8000 - PC-8800 Series
+NEC PC98
+Nintendo DS
+Nintendo Famicom Disk System
 Nintendo Game Boy
 Nintendo Game Boy Advance
 Nintendo Game Boy Color
-Mattel - Intellivision
-Arcade
-Arcade
-Arcade
-Arcade
-Sega Master System
-Sega Mega Drive - Genesis
-Microsoft - MSX
 Nintendo N64
-Nintendo N64
-Sega Atomiswave Naomi
-Sega Atomiswave Naomi
-Nintendo DS
+Nintendo NES - Famicom
+Nintendo Pokemon Mini
+Nintendo SNES - SFC
+Nintendo Virtual Boy
+OpenBOR
+PC DOS
+PICO-8
+Palm OS
+Philips CDi
+RPG Maker 2000 - 2003
+ScummVM
 SNK Neo Geo
 SNK Neo Geo CD
-Nintendo NES-Famicom
-Nintendo FDS
 SNK Neo Geo Pocket - Color
-SNK Neo Geo Pocket - Color
-Palm OS
-DOS
-NEC PC-8000 - PC-8800 series
-NEC PC98
-NEC PC Engine
-NEC PC Engine
-NEC PC-FX
-PICO-8
-Nintendo Pokemon Mini
-External - Ports
-Sony Playstation Portable
-Sony PlayStation
-Sega Saturn
-ScummVM
 Sega 32X
+Sega Atomiswave Naomi
+Sega Dreamcast
+Sega Game Gear
+Sega Master System
 Sega Mega CD - Sega CD
-MSX-SVI-ColecoVision-SG1000
-Nintendo SNES-SFC
-Watara Supervision
-TIC-80
-GCE-Vectrex
-Commodore VIC-20
-Nintendo Virtual Boy
-Bandai WonderSwan-Color
-Bandai WonderSwan-Color
+Sega Mega Drive - Genesis
+Sega SG-1000
+Sega Saturn
 Sharp X1
 Sharp X68000
 Sinclair ZX 81
 Sinclair ZX Spectrum
+Sony PlayStation
+Sony PlayStation Portable
+SVI - ColecoVision - SG1000
+TIC-80
+The 3DO Company - 3DO
+Uzebox
+Vircon32
+WASM-4
+Watara Supervision
 ```
 ## The peas.json file
-This file is located in `.scrappy/static/peas.json` and is used by Skyscraper to define file extensions available for each platform, as well as supported scraper modules (currently Scrappy only supports screenscraper). This file can be edited to add any file extension to any platform as needed.
+This file is located in `static/.skyscraper/peas.json` inside the app bundle and is used by Skyscraper to define file extensions available for each platform, as well as supported scraper modules. You can edit this file to add file extensions or adjust scraper modules per platform.
 ```json
 {
     "3do": {
@@ -1120,6 +1122,16 @@ This file is located in `.scrappy/static/peas.json` and is used by Skyscraper to
             "*.love"
         ],
         "scrapers": []
+    },
+    "lowresnx": {
+        "aliases": [],
+        "formats": [
+            "*.zip",
+            "*.nx"
+        ],
+        "scrapers": [
+            "screenscraper"
+        ]
     },
     "macintosh": {
         "aliases": [],
@@ -2106,9 +2118,11 @@ This file is located in `.scrappy/static/peas.json` and is used by Skyscraper to
             "sony playstation"
         ],
         "formats": [
+            "*.bin",
             "*.cbn",
             "*.chd",
             "*.cue",
+            "*.ecm",
             "*.img",
             "*.iso",
             "*.m3u",
@@ -2382,6 +2396,16 @@ This file is located in `.scrappy/static/peas.json` and is used by Skyscraper to
             "screenscraper"
         ]
     },
+    "uzebox": {
+        "aliases": [],
+        "formats": [
+            "*.zip",
+            "*.uze"
+        ],
+        "scrapers": [
+            "screenscraper"
+        ]
+    },
     "vectrex": {
         "aliases": [],
         "formats": [
@@ -2428,6 +2452,16 @@ This file is located in `.scrappy/static/peas.json` and is used by Skyscraper to
             "screenscraper"
         ]
     },
+    "vircon32": {
+        "aliases": [],
+        "formats": [
+            "*.zip",
+            "*.v32"
+        ],
+        "scrapers": [
+            "screenscraper"
+        ]
+    },
     "virtualboy": {
         "aliases": [
             "nintendo virtual boy",
@@ -2451,6 +2485,16 @@ This file is located in `.scrappy/static/peas.json` and is used by Skyscraper to
             "mobygames",
             "screenscraper",
             "thegamesdb"
+        ]
+    },
+    "wasm4": {
+        "aliases": [],
+        "formats": [
+            "*.zip",
+            "*.wasm"
+        ],
+        "scrapers": [
+            "screenscraper"
         ]
     },
     "wii": {
