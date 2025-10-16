@@ -14,4 +14,4 @@
 > Yes! As long as they are properly assigned in muOS, Scrappy is able to identify and use your subfolders.
 
 ### My application crashed or is hanging, what should I do?
-> Open a [new issue](https://github.com/gabrielfvale/scrappy/issues) with your log file attached (located in `/mnt/mmc/MUOS/application/.scrappy/logs`), or get help in the [muOS discord thread](https://discord.com/channels/1152022492001603615/1301609580459200533)
+> Open a [new issue](https://github.com/saitamasahil/scrappy/issues) with your log file attached (located in `/mnt/mmc/MUOS/application/.scrappy/logs`).
