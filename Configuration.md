@@ -23,7 +23,13 @@ userCreds="USER:PASS"
 > The `cacheFolder`, `gameListFolder`, and `artworkXml` settings are pre-filled with default values. You can change these to suit your preferences (e.g., store the cache on the second SD card). However, leaving them empty or specifying invalid folders will cause Scrappy to malfunction.
   
 ### Adding Credentials
-In the `[screenscraper]` section, the `userCreds` entry is where you should add your [Screenscraper.fr](https://www.screenscraper.fr/) credentials. While you don't need an account to run Scrappy, **creating a free account** will significantly increase your scraping limit, as anonymous users are restricted to a small daily quota.
+You can add [Screenscraper.fr](https://www.screenscraper.fr/) credentials by going to the **Settings** of the **Scrappy** app and using the on-screen keyboard to enter your **username** and **password**.
+
+There is another way to add **Screenscraper Credentials** in the `skyscraper_config.ini` file.  
+In the `[screenscraper]` section, the `userCreds` entry is where you should add your [Screenscraper.fr](https://www.screenscraper.fr/) credentials.  
+
+While you don't need an account to run **Scrappy**, **creating a free account** will significantly increase your scraping limit, as anonymous users are restricted to a small daily quota.
+
 
 Example:
 ```ini
