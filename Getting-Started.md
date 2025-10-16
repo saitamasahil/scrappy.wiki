@@ -2,7 +2,7 @@
 
 To install Scrappy, follow these steps:
 
-1. Download the [latest release](https://github.com/gabrielfvale/scrappy/releases) (not the update package - that's for OTA!).
+1. Download the [latest release](https://github.com/saitamasahil/scrappy/releases) (not the update package - that's for OTA!).
 2. Move the downloaded file to the `/mnt/mmc/MUOS/ARCHIVE` folder.
 3. Open **Archive Manager** and select the file to install.
 4. After installation, you’ll find an entry called "Scrappy" in the **Applications** section.
@@ -28,7 +28,7 @@ If no assigned cores are found, you'll get this warning:
 ## Reporting bugs
 This is a project that is being developed at a fast pace, and bugs *will* happen. If they happen to you, it is **extremely important** that you provide relevant information when [opening an issue](https://github.com/saitamasahil/scrappy/issues/new).
 
-1. Report which version of Scrappy you are running (`v2.1.0` for example)
+1. Report which version of Scrappy you are running
 2. Provide your **log file** of when the bug happened. Logs are located at `/mnt/mmc/MUOS/application/Scrappy/.scrappy/logs`
 3. If necessary, provide a screenshot of a crash or any other relevant information
 4. If necessary, provide your configuration files (`config.ini` and `skyscraper_config.ini`) **removing your Screenscraper credentials first!**
