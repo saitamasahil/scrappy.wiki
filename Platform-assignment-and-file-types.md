@@ -3,6 +3,7 @@ Following is the list of all platforms supported by Skyscraper.
 ```
 3do
 3ds
+PORTS
 actionmax
 ags
 amiga
@@ -15,6 +16,7 @@ arduboy
 astrocade
 atari2600
 atari5200
+atari7800
 atari800
 atarijaguar
 atarijaguarcd
@@ -48,6 +50,7 @@ gmaster
 intellivision
 j2me
 love
+lowresnx
 macintosh
 mame
 mame-advmame
@@ -86,7 +89,6 @@ ps2
 ps3
 ps4
 ps5
-PORTS
 psp
 psvita
 psx
@@ -108,11 +110,14 @@ symbian
 ti99
 tic80
 trs-80
+uzebox
 vectrex
 vic20
 videopac
+vircon32
 virtualboy
 vsmile
+wasm4
 wii
 wiiu
 wonderswan
