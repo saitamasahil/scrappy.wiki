@@ -872,6 +872,7 @@ This file is located in `static/.skyscraper/peas.json` inside the app bundle and
         "aliases": [],
         "formats": [
             "*.ini"
+            "*.cfg"
         ],
         "scrapers": [
             "screenscraper"
