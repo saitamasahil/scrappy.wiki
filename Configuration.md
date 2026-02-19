@@ -15,9 +15,10 @@ videos="false"
 verbosity="0"
 hints="false"
 unattend="true"
-
 [screenscraper]
 userCreds="USER:PASS"
+[thegamesdb]
+userCreds="<your-private-api-key-of-64chars>"
 ```
 > [!CAUTION]
 > The `cacheFolder`, `gameListFolder`, and `artworkXml` settings are pre-filled with default values. You can change these to suit your preferences (e.g., store the cache on the second SD card). However, leaving them empty or specifying invalid folders will cause Scrappy to malfunction.
@@ -30,11 +31,18 @@ In the `[screenscraper]` section, the `userCreds` entry is where you should add 
 
 While you don't need an account to run **Scrappy**, **creating a free account** will significantly increase your scraping limit, as anonymous users are restricted to a small daily quota.
 
-
 Example:
 ```ini
 [screenscraper]
 userCreds="example:example"
+```
+
+The **TheGamesDB API** is limited to **1,000 requests per IP address per month**. To increase this limit, you must register for a private API key. Once obtained, add your key to the `userCreds=` field in the `[thegamesdb]` section of your configuration.
+
+Example:
+```ini
+[thegamesdb]
+userCreds="<your-private-api-key-of-64chars>"
 ```
 
 ## Scrappy Config
