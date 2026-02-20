@@ -25,7 +25,7 @@ userCreds="<your-private-api-key-of-64chars>"
   
 ### Adding Credentials
 
-#### Getting Screenscraper credentials
+#### Getting Screenscraper Credentials
 
 You can add [Screenscraper.fr](https://www.screenscraper.fr/) credentials by going to the **Settings** of the **Scrappy** app and using the on-screen keyboard to enter your **username** and **password**.
 
@@ -45,15 +45,15 @@ userCreds="example:example"
 2. After logging in, visit:  
    https://api.thegamesdb.net/key.php
 3. Request a new API key or retrieve your already requested key.
-4. Copy the key and add it to Scrappy’s settings or your configuration file as shown above.
+4. Copy the key and add it to Scrappy’s settings or your configuration file as shown below.
 
 #### Increasing the API Limit
 
-If you need more than **1,000 requests per month**, you must **register for a private API key** through TheGamesDB. Private keys provide higher request limits and are recommended for heavy or automated usage.
-The **TheGamesDB API** is limited to **1,000 requests per IP address per month**.  
+The **TheGamesDB API** is limited to **1,000 requests per IP address per month**. If you need more than **1,000 requests per month**, you must **register for a private API key** through TheGamesDB. Private keys provide higher request limits and are recommended for heavy usage. 
+
 To scrape data from TheGamesDB, **you must obtain an API key**.
 
-Once you have your API key, add it using **Scrappy’s web server settings**, or manually include it in your configuration file by setting the following field:
+Once you have your API key, add it using **Scrappy’s web server from settings**, or manually include it in your configuration file by setting the following field:
 
 Example:
 ```ini
