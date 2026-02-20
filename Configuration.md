@@ -24,6 +24,9 @@ userCreds="<your-private-api-key-of-64chars>"
 > The `cacheFolder`, `gameListFolder`, and `artworkXml` settings are pre-filled with default values. You can change these to suit your preferences (e.g., store the cache on the second SD card). However, leaving them empty or specifying invalid folders will cause Scrappy to malfunction.
   
 ### Adding Credentials
+
+#### Getting Screenscraper credentials
+
 You can add [Screenscraper.fr](https://www.screenscraper.fr/) credentials by going to the **Settings** of the **Scrappy** app and using the on-screen keyboard to enter your **username** and **password**.
 
 There is another way to add **Screenscraper Credentials** in the `skyscraper_config.ini` file.  
@@ -36,8 +39,21 @@ Example:
 [screenscraper]
 userCreds="example:example"
 ```
+#### Getting TheGamesDB API Key
 
-The **TheGamesDB API** is limited to **1,000 requests per IP address per month**. To increase this limit, you must register for a private API key. Once obtained, add your key to the `userCreds=` field in the `[thegamesdb]` section of your configuration.
+1. Go to https://thegamesdb.net/ and log in (or create an account if you don’t have one).
+2. After logging in, visit:  
+   https://api.thegamesdb.net/key.php
+3. Request a new API key or retrieve your already requested key.
+4. Copy the key and add it to Scrappy’s settings or your configuration file as shown above.
+
+#### Increasing the API Limit
+
+If you need more than **1,000 requests per month**, you must **register for a private API key** through TheGamesDB. Private keys provide higher request limits and are recommended for heavy or automated usage.
+The **TheGamesDB API** is limited to **1,000 requests per IP address per month**.  
+To scrape data from TheGamesDB, **you must obtain an API key**.
+
+Once you have your API key, add it using **Scrappy’s web server settings**, or manually include it in your configuration file by setting the following field:
 
 Example:
 ```ini
