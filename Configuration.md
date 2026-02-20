@@ -47,9 +47,7 @@ userCreds="example:example"
 3. Request a new API key or retrieve your already requested key.
 4. Copy the key and add it to Scrappy’s settings or your configuration file as shown below.
 
-The **TheGamesDB API** is limited to **1,000 requests per IP address per month**. If you need more than **1,000 requests per month**, you must **register for a private API key** through TheGamesDB. Private keys provide higher request limits and are recommended for heavy usage. 
-
-To scrape data from TheGamesDB, **you must obtain an API key**.
+The **TheGamesDB API** is limited to **1,000 requests per IP address per month**. If you need more than **1,000 requests per month**, you must **register for a private API key** through TheGamesDB. Private keys provide higher request limits and are recommended for heavy usage.
 
 Once you have your API key, add it using **Scrappy’s web server from settings**, or manually include it in your configuration file by setting the following field:
 
