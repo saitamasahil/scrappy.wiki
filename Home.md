@@ -1,20 +1,42 @@
-![scrappy](https://github.com/user-attachments/assets/78e48f14-45a8-427d-99ba-80f20ba018dd)
 # Scrappy
-Scrappy is an art scraper for muOS, with the standout feature of incorporating a fully-fledged **Skyscraper** app under the hood. This integration enables near-complete support for artwork XML layouts, allowing Scrappy to scrape, cache assets, and generate artwork using XML mixes with ease.
 
-## Features
-* Skyscraper backend (artwork XML, cached data, and many other features)
-* Auto-detection of storage preferences
-* Auto-detection of ROM folders (based on muOS core assignments)
-* Configurable app options
-* Simple UI & navigation
-* Support for user-created artworks (easily drop your XML in `templates/`)
-* Support for `box`, `preview` and `splash` outputs
-* Support for `arm64` devices with LOVE2d
-* OTA updates
+<p align="center">
+  <img src="banner/banner1.png" alt="scrappy" width="40%">
+</p>
 
-## Caveats
-* Screenscraper credentials need to be added in settings
-* First time scraping can be slow (this is expected)
+> Maintained fork by **saitamasahil** · Original author **gabrielfvale** · Original repo: https://github.com/gabrielfvale/scrappy
 
-![image](https://github.com/user-attachments/assets/ac320ab1-30ed-459c-8b32-d0b201232b34)
+Scrappy is an artwork scraper for muOS, with the standout feature of incorporating a fully-fledged **Skyscraper** app under the hood. This integration enables near-complete support for artwork XML layouts, allowing Scrappy to scrape, cache assets, and generate artwork using XML mixes with ease. This fork of Scrappy is maintained to improve compatibility with muOS, add new features, provide ongoing updates, and ensure long-term support while staying true to the original vision of the project.
+
+## A Visual Tour
+
+<p align="center">
+  <img src="showcase/showcase1.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase2.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase3.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase4.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase5.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase6.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase7.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase8.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase9.png" width="85%">
+</p>
+<p align="center">
+  <img src="showcase/showcase10.png" width="85%">
+</p>
