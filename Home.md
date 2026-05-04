@@ -1,7 +1,7 @@
 # Scrappy
 
 <p align="center">
-  <img src="banner/banner1.png" alt="scrappy" width="40%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/banner/banner1.png" alt="scrappy" width="40%">
 </p>
 
 > Maintained fork by **saitamasahil** · Original author **gabrielfvale** · Original repo: https://github.com/gabrielfvale/scrappy
@@ -11,32 +11,32 @@ Scrappy is an artwork scraper for muOS, with the standout feature of incorporati
 ## A Visual Tour
 
 <p align="center">
-  <img src="showcase/showcase1.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase1.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase2.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase2.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase3.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase3.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase4.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase4.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase5.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase5.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase6.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase6.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase7.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase7.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase8.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase8.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase9.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase9.png" width="85%">
 </p>
 <p align="center">
-  <img src="showcase/showcase10.png" width="85%">
+  <img src="https://raw.githubusercontent.com/saitamasahil/scrappy/main/showcase/showcase10.png" width="85%">
 </p>
