@@ -1,6 +1,0 @@
-* [Home](https://github.com/saitamasahil/scrappy/wiki)
-* [Getting Started](https://github.com/saitamasahil/scrappy/wiki/Getting-Started)
-* [Configuration](https://github.com/saitamasahil/scrappy/wiki/Configuration)
-* [Platform assignment and file types](https://github.com/saitamasahil/scrappy/wiki/Platform-assignment-and-file-types)
-* [Advanced usage](https://github.com/saitamasahil/scrappy/wiki/Advanced-usage)
-* [FAQ](https://github.com/saitamasahil/scrappy/wiki/FAQ)
